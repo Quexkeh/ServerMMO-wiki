@@ -6,11 +6,11 @@ This wiki describes the behavior verified in the ServerMMO source code. Exact un
 
 ## Start here
 
-- [Getting Started](Getting-Started) — skills, XP, Power Level, and ability points.
-- [Skills and Abilities](Skills-and-Abilities) — all professions and their abilities.
-- [Commands](Commands) — player commands and their usage.
-- [Economy and Trading](Economy-and-Trading) — balances, the shop, and auction house.
-- [Mob Levels](Mob-Levels) — understanding stronger mobs.
+- [Getting Started](Getting-Started.md) — skills, XP, Power Level, and ability points.
+- [Skills and Abilities](Skills-and-Abilities.md) — all professions and their abilities.
+- [Commands](Commands.md) — player commands and their usage.
+- [Economy and Trading](Economy-and-Trading.md) — balances, the shop, and auction house.
+- [Mob Levels](Mob-Levels.md) — understanding stronger mobs.
 
 ## What ServerMMO adds
 
