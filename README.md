@@ -9,6 +9,7 @@ This wiki describes the behavior verified in the ServerMMO source code. Exact un
 - [Getting Started](Getting-Started.md) — skills, XP, Power Level, and ability points.
 - [Skills and Abilities](Skills-and-Abilities.md) — all professions and their abilities.
 - [Commands](Commands.md) — player commands and their usage.
+- [Custom Items](Custom-Items.md) — rare botanicals, permanent bonuses, drop chances, and how to obtain them.
 - [Economy and Trading](Economy-and-Trading.md) — balances, the shop, and auction house.
 - [Mob Levels](Mob-Levels.md) — understanding stronger mobs.
 
